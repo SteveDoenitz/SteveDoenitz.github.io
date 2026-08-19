@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="utf-8" standalone="yes"?>
-<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom" xmlns:content="http://purl.org/rss/1.0/modules/content/">
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
   <channel>
     <title>Posts on Steve Doenitz</title>
     <link>https://example.org/posts/</link>
@@ -13,8 +13,7 @@
       <link>https://example.org/posts/my-first-post/</link>
       <pubDate>Fri, 27 Mar 2026 10:44:30 +0800</pubDate>
       <guid>https://example.org/posts/my-first-post/</guid>
-      <description>&lt;h2 id=&#34;introduction&#34;&gt;Introduction&lt;/h2&gt;
-&lt;p&gt;Hello world!&lt;/p&gt;</description>
+      <description>&lt;h2 id=&#34;introduction&#34;&gt;Introduction&lt;/h2&gt;&#xA;&lt;p&gt;Hello world!&lt;/p&gt;</description>
     </item>
   </channel>
 </rss>
